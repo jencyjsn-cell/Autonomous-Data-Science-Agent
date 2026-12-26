@@ -1,274 +1,124 @@
-# 🧠 Autonomous Data Science Agent
+# 🤖 Autonomous Data Science Agent
 
-An AI-powered **Autonomous Data Science System** that can analyze datasets, generate visualizations, train machine learning models, and produce human-readable insights automatically using AI agents.
+### An AI-Powered Automated Data Analysis and Machine Learning System
 
-This project simulates the workflow of a **data scientist** using **LLMs + Machine Learning + Agent-based architecture**.
+**Developed by: Jency Jaison**
 
----
+## 📌 About the Project
 
-# 🚀 Features
+Autonomous Data Science Agent is an intelligent Python-based system designed to automate the data science workflow.
 
-## 📊 Automatic Dataset Analysis
-- Automatically analyzes uploaded datasets
-- Detects column types
-- Identifies missing values
-- Generates dataset summaries
-- Cleans the dataset for machine learning
+It helps users analyze datasets, identify data quality issues, generate visualizations, perform machine learning experiments, and extract meaningful insights with minimal manual effort.
 
----
+The main objective is to simplify complex data science tasks through an agent-based architecture.
 
-## 📈 Visualization Agent
+## ✨ Key Features
 
-The system automatically generates visualizations from the dataset.
+- **Automated Data Analysis:** Analyzes datasets and identifies columns, data types, and missing values.
+- **Smart Data Cleaning:** Helps handle missing values and improve dataset quality.
+- **Data Visualization:** Generates histograms, scatter plots, bar charts, and correlation heatmaps.
+- **Machine Learning:** Supports automated prediction and model analysis.
+- **Planning Agent:** Organizes the data science workflow.
+- **Prediction Agent:** Handles machine learning prediction tasks.
+- **Visualization Agent:** Generates meaningful graphical representations.
+- **Chat Agent:** Provides an interface for interacting with data insights.
 
-Supported charts:
+## 🔄 Project Workflow
 
-- Histogram
-- Scatter plot
-- Bar chart
-- Correlation heatmap
-- Feature distribution plots
+1. Dataset Input
+2. Data Understanding
+3. Automated Data Analysis
+4. Data Cleaning
+5. Data Visualization
+6. Machine Learning
+7. Prediction and Insights
 
-Workflow:
+## 🛠️ Technologies Used
 
-1. LLM generates visualization code
-2. Code executes in a safe environment
-3. Chart image is generated
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- AI Agent Architecture
 
----
+## 📂 Project Structure
 
-## 🤖 Machine Learning Training
-
-The system automatically performs machine learning training.
-
-Steps:
-
-1. Detect target column
-2. Determine ML task (classification / regression)
-3. Preprocess dataset
-4. Train multiple models
-5. Evaluate models
-6. Select the best model
-7. Generate a training report
-
-Models used:
-
-- RandomForest
-- GradientBoosting
-- ExtraTrees
-
-The system also builds a **Voting Ensemble model**.
-
-⚠️ Note:
-The system **trains models and generates a report but does not save the trained model.**
-
----
-
-# 🧩 System Architecture
-
-```
-User Query
-    ↓
-Planning Agent
-    ↓
-Data Analysis Agent
-    ↓
-Visualization Agent
-    ↓
-Training Agent
-```
-
-Each agent updates a shared **AgentState** object.
-
----
-
-# 🧠 Agents
-
-## 1️⃣ Planning Agent
-
-Responsible for understanding the user request.
-
-Tasks:
-
-- Detect user intent
-- Validate dataset
-- Route workflow
-
-Outputs:
-
-- dataset_info
-- intent
-- reason
-
----
-
-## 2️⃣ Data Analysis Agent
-
-Performs Exploratory Data Analysis (EDA).
-
-Capabilities:
-
-- Detect missing values
-- Analyze feature distributions
-- Clean dataset
-- Generate statistics
-
-Outputs:
-
-- cleaned_df
-- analysis_summary
-- analysis_json
-
----
-
-## 3️⃣ Visualization Agent
-
-Generates charts automatically from the dataset.
-
-Process:
-
-1. Generate visualization code
-2. Execute code safely
-3. Save chart image
-
-Outputs:
-
-- viz_image_path
-- viz_code
-- viz_history
-
----
-
-## 4️⃣ Training Agent
-
-Core machine learning component.
-
-Steps:
-
-1. Detect target column automatically
-2. Determine ML task
-3. Encode categorical features
-4. Scale numerical features
-5. Train models
-6. Evaluate performance
-7. Select best model
-8. Generate training report
-
-Outputs:
-
-- task_type
-- target_column
-- feature_names
-- evaluation
-- voting_evaluation
-- all_model_scores
-- best_model_name
-- training_summary
-
----
-
-# 📊 Example Output
-
-Example training results:
-
-```
-RandomForest → Accuracy: 0.50
-GradientBoosting → Accuracy: 0.50
-ExtraTrees → Accuracy: 0.50
-```
-
-Feature importance:
-
-```
-salary → 46%
-age → 39%
-department → 15%
-```
-
----
-
-# 🛠 Tech Stack
-
-| Component | Technology |
-|-----------|-----------|
-| Language | Python |
-| LLM | Groq / Claude |
-| Agent Framework | LangGraph |
-| Data Processing | Pandas |
-| Machine Learning | Scikit-learn |
-| Visualization | Matplotlib / Seaborn |
-| Sandbox Execution | Docker |
-
----
-
-# 📂 Project Structure
-
-```
-data-science-agent
+```text
+Autonomous-Data-Science-Agent/
 │
-├── agents
+├── agents/
+│   ├── chat_agent.py
+│   ├── data_analysis.py
 │   ├── planning_agent.py
-│   ├── analysis_agent.py
-│   ├── visualization_agent.py
-│   ├── training_agent.py
-│   └── prediction_agent.py
+│   ├── prediction_agent.py
+│   └── visualization_agent.py
 │
-├── state
-│   └── agent_state.py
+├── routes/
+│   └── route.py
 │
-├── utils
+├── state/
+│   └── state.py
 │
-└── README.md
+├── graph.py
+├── main.py
+├── README.md
+└── Test_Loan_Home.csv
 ```
 
----
+## ⚙️ Installation and Setup
 
+**Step 1: Clone the repository**
 
-
-Install dependencies
-
-```
-pip install -r requirements.txt
+```bash
+git clone https://github.com/jencyjsn-cell/Autonomous-Data-Science-Agent.git
 ```
 
----
+**Step 2: Open the project directory**
 
-# ▶️ Running the Project
-
-Run the system:
-
+```bash
+cd Autonomous-Data-Science-Agent
 ```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install pandas numpy matplotlib scikit-learn
+```
+
+Install any additional dependencies required by the project.
+
+**Step 4: Run the project**
+
+```bash
 python main.py
 ```
 
-Example output:
+## 🎯 Project Objectives
 
-```
-TrainingAgent: Dataset loaded
-TrainingAgent: Target column detected
-TrainingAgent: Training models
-TrainingAgent: Best model selected
-TrainingAgent: Report generated
-```
+- Reduce manual effort in data analysis.
+- Automate repetitive data science tasks.
+- Make machine learning workflows easier.
+- Generate useful insights from raw datasets.
+- Improve accessibility of data science for beginners.
 
----
+## 🚀 Future Enhancements
 
+- Advanced Explainable AI.
+- Support for multiple dataset formats.
+- Automated model comparison.
+- Interactive data visualization.
+- Intelligent dataset recommendation.
+- Downloadable analysis reports.
 
+## 👩‍💻 Author
 
-# 🎯 Goal
+**Jency Jaison**
 
-The goal of this project is to build a system that behaves like a **virtual data scientist**:
+B.Tech Computer Science Engineering (AI & ML)
 
-```
-Dataset
-   ↓
-Automatic Analysis
-   ↓
-Visualization
-   ↓
-Machine Learning
-   ↓
-Insights
-```
+GitHub: [@jencyjsn-cell](https://github.com/jencyjsn-cell)
 
 ---
+
+⭐ If you find this project interesting, consider giving it a star!
